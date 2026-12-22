@@ -1,0 +1,28 @@
+
+services:
+  web:
+    image: nginx:alpine
+    container_name: mycoach-web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./public:/usr/share/nginx/html
+    restart: unless-stopped
+
+  db:
+    image: postgres:16-alpine
+    container_name: mycoach-db
+    env_file:
+      - .env
+    networks:
+      - projet-net
+    volumes:
+      - pg_projet_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+networks:
+  projet-net:
+    internal: true
+
+volumes:
+  pg_projet_data:
