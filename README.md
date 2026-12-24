@@ -32,13 +32,13 @@ Avant de lancer le projet, vous devez disposer de :
 ### 1. Cloner le dépôt
 
 ```bash
-git clone https://github.com/Coco23-sys/MyCoachProgram-app.git
+git clone https://github.com/Coco23-sys/CoachProgram-app.git
 ```
 
 ### 2. Accéder au projet
 
 ```bash
-cd MyCoachProgram-app
+cd CoachProgram-app
 ```
 
 ### 3. Configurer les variables d'environnement
