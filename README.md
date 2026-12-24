@@ -88,8 +88,8 @@ puis intégrées dans `dev` avant validation sur `main`.
 
 ## Gestion de projet
 
-- Trello : [Lien vers le tableau Trello](https://trello.com/)
-- Figma : [Lien vers la maquette Figma](https://figma.com/)
+- Trello : [Lien vers le tableau Trello](https://trello.com/b/g2tBguhY/coachprogram-suivi-agile)
+- Figma : [Lien vers la maquette Figma](https://www.figma.com/design/83a4L2Ebf4jaoIvbyAflWx/CoachingProgram?node-id=10-51&t=zEJj9aIlUWwK4ZU3-1)
 
 ## Sécurité
 
